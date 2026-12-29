@@ -3,6 +3,7 @@ plugins { id 'com.android.application' }
 android {
     namespace 'com.sys.update'
     compileSdk 34
+
     defaultConfig {
         applicationId "com.sys.update"
         minSdk 23
@@ -17,11 +18,12 @@ android {
     buildTypes {
         release {
             minifyEnabled false
+            shrinkResources false
             signingConfig signingConfigs.debug
         }
     }
 }
 
 dependencies {
-    implementation 'com.google.firebase:firebase-database:20.3.0'
+    implementation 'com.google.firebase:firebase-database:20.0.6'
 }
